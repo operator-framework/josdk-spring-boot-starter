@@ -51,7 +51,7 @@
     <maven.compiler.target>17</maven.compiler.target>
     <maven.compiler.release>17</maven.compiler.release>
     <spotless.version>3.12.0</spotless.version>
-    <josdk.version>5.7.0</josdk.version>
+    <josdk.version>5.7.1</josdk.version>
     <spring-boot.version>4.2.0</spring-boot.version>
     <surefire.version>3.6.1</surefire.version>
     <fabric8-client.version>8.0.0</fabric8-client.version>
